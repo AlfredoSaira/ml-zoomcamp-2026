@@ -1,3 +1,6 @@
 .venv/
 __pycache__/
 .ipynb_checkpoints/
+08-deep-learning/data/
+08-deep-learning/data.zip
+08-deep-learning/runs/
